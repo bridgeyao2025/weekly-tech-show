@@ -1,5 +1,104 @@
 [
   {
+    "id": "73221bbd862c",
+    "title": "[B站] COMSOL<em class=\"keyword\">光学系统中的结构-热-<em class=\"keyword\">光学性能仿真分析 — O88-888-888",
+    "url": "https://www.bilibili.com/video/BV1nf4y1z7qo",
+    "source": "B站·O88-888-888",
+    "domain": "optical",
+    "category": "tech",
+    "summary": "http://cn.comsol.com/models\nCOMSOL光学系统中的结构-热-光学性能仿真分析",
+    "published_at": "2021-02-18",
+    "fetched_at": "2026-11-29 03:22:04"
+  },
+  {
+    "id": "2ffbc9553048",
+    "title": "[B站] <em class=\"keyword\">光学镜头<em class=\"keyword\">设计思路及方法 — 光与镜头",
+    "url": "https://www.bilibili.com/video/BV1CK1uzFEVT",
+    "source": "B站·光与镜头",
+    "domain": "optical",
+    "category": "tech",
+    "summary": "光学镜头设计思路及方法",
+    "published_at": "2026-11-28",
+    "fetched_at": "2026-11-29 03:22:03"
+  },
+  {
+    "id": "729d36002b6c",
+    "title": "[B站] 1mm<em class=\"keyword\">镀膜光学镜片玻璃激光切割小圆 — 激光切割玻璃金属",
+    "url": "https://www.bilibili.com/video/BV1bByUz2Eh1",
+    "source": "B站·激光切割玻璃金属",
+    "domain": "pvd",
+    "category": "tech",
+    "summary": "",
+    "published_at": "2026-11-26",
+    "fetched_at": "2026-11-29 03:21:47"
+  },
+  {
+    "id": "f072e88c47ac",
+    "title": "[B站] <em class=\"keyword\">PVD真空电镀 #卫浴工厂 #<em class=\"keyword\">PVD真空镀膜 #电镀 #五金表面加工 #五金表面处理 — 德芯射频电源",
+    "url": "https://www.bilibili.com/video/BV1Nc1uzYEBM",
+    "source": "B站·德芯射频电源",
+    "domain": "pvd",
+    "category": "tech",
+    "summary": "PVD真空电镀 #卫浴工厂 #PVD真空镀膜 #电镀 #五金表面加工 #五金表面处理",
+    "published_at": "2026-11-28",
+    "fetched_at": "2026-11-29 03:21:44"
+  },
+  {
+    "id": "0435632f2392",
+    "title": "[B站] 工业<em class=\"keyword\">设计CMF-金属<em class=\"keyword\">材料 演变历史｜分类｜加工<em class=\"keyword\">工艺｜应用领域-新手/小白必备 — 东巴文设计",
+    "url": "https://www.bilibili.com/video/BV1sWe4zHE5T",
+    "source": "B站·东巴文设计",
+    "domain": "cmf",
+    "category": "tech",
+    "summary": "",
+    "published_at": "2025-08-26",
+    "fetched_at": "2026-11-29 03:21:21"
+  },
+  {
+    "id": "9e42703f6be2",
+    "title": "高分子3D打印走进汽车：从“打个样”到“真装车”",
+    "url": "https://www.aibang.com/a/72211",
+    "source": "aibang.com",
+    "domain": "cmf",
+    "category": "industry",
+    "summary": "3D打印塑料的整体市场中，汽车是最大的最终用途板块，2025年占到约30%的份额，全球3D打印塑料市场本身预计从2026年的18.6亿美元增长到2034年的104亿美元。不同机构对“汽车3D打印”整体市场的口径差异很大，从几十亿到上百亿美元都有，但方向是一致的：高分子。2022年3月，标致在新款308上首次将3D打印配件纳入官方Lifestyle产品线，包括太阳镜盒、杯托和手机支架，材料为弹性聚合物。后视镜盖用SLA验证外观设计；充电口盖则因为结构复杂到无法铣削、开注塑模又不值得，只能用SLS打印PA材料做功能测试。，材料为聚烯烃基复合材料。",
+    "published_at": "2026-11-29",
+    "fetched_at": "2026-11-29 03:21:11"
+  },
+  {
+    "id": "dbd0fca93ed5",
+    "title": "Food Chem：基于Fe掺杂MnO2/石墨烯复合材料的机器学习辅助比色传感器阵列，用于藤茶中黄酮类化合物识别与生物活性预测",
+    "url": "https://www.x-techcon.com/article/213327.html",
+    "source": "x-techcon.com",
+    "domain": "cmf",
+    "category": "industry",
+    "summary": "2026-11-28 19:21:30。欢迎各位专家学者在公众号平台报道最新研究工作，荐稿请联系小编Robert（微信ID：BrainX007）； 或将稿件发送至lgl010@vip.163.com。Food Chem：基于Fe掺杂MnO2/石墨烯复合材料的机器学习辅助比色传感器阵列，用于藤茶中黄酮类化合物识别与生物活性预测。",
+    "published_at": "2026-11-29",
+    "fetched_at": "2026-11-29 03:21:04"
+  },
+  {
+    "id": "cf93e43479e2",
+    "title": "鑫科材料：XKC70385产品研发取得关键阶段性突破",
+    "url": "https://36kr.com/newsflashes/4089017756629633?f=rss",
+    "source": "36氪",
+    "domain": "cmf",
+    "category": "patent",
+    "summary": "36氪获悉，据鑫科材料消息，面向AI算力中心与新能源汽车行业对高端连接器用高强高导、抗应力松弛、无铍环保材料的迫切需求，公司成功开发出具有自主知识产权的铜镍硅钴系合金XKC70385，并获授权发明专利“一种高强度耐高温铜合金带材及其在AI算力中心的应用”。",
+    "published_at": "2026-11-29",
+    "fetched_at": "2026-11-29 03:20:59"
+  },
+  {
+    "id": "154e26c74f30",
+    "title": "融资数千万元，律动造物想让材料AI从实验室走进工厂",
+    "url": "https://36kr.com/p/4089197345421957?f=rss",
+    "source": "36氪",
+    "domain": "cmf",
+    "category": "tech",
+    "summary": "&nbsp; 律动造物创始人谢童 文｜赵芮 编辑｜张雨忻 近年来，AI正在从帮科学家查找资料、处理数据，走向直接参与科研，甚至尝试自主设计和执行实验。这一方向也被称为AI for Science（AI4S）。 材料科学是AI4S发展较快的方向之一。过去，科学家要从大量材料组合中反复试验，寻找符合要求的新材料；如今，AI已经能够帮助预测材料性能、筛选配方、设计实验，缩短早期研发过程。 但目前，材料学",
+    "published_at": "2026-11-29",
+    "fetched_at": "2026-11-29 03:20:59"
+  },
+  {
     "id": "ace626283d03",
     "title": "[B站] <em class=\"keyword\">zemax-<em class=\"keyword\">光学设计-到时间学习了！<em class=\"keyword\">Zemax：色差的实现 — 理工院之光",
     "url": "https://www.bilibili.com/video/BV1bFf2YiEdk",

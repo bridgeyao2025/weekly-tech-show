@@ -1,5 +1,104 @@
 [
   {
+    "id": "eede13e632b1",
+    "title": "[B站] 几何<em class=\"keyword\">光学 像差 <em class=\"keyword\">光学设计 — 光学老人",
+    "url": "https://www.bilibili.com/video/BV1UE421P7ux",
+    "source": "B站·光学老人",
+    "domain": "optical",
+    "category": "tech",
+    "summary": "",
+    "published_at": "2024-06-15",
+    "fetched_at": "2026-12-02 17:49:21"
+  },
+  {
+    "id": "9fb6d1f7f494",
+    "title": "[B站] <em class=\"keyword\">Zemax光学设计公差向导设置 — 光学设计",
+    "url": "https://www.bilibili.com/video/BV1GK1hzzEGL",
+    "source": "B站·光学设计",
+    "domain": "optical",
+    "category": "tech",
+    "summary": "-",
+    "published_at": "2026-12-01",
+    "fetched_at": "2026-12-02 17:49:21"
+  },
+  {
+    "id": "caa7cffa1115",
+    "title": "[B站] <em class=\"keyword\">Zemax光学设计公差收藏版本 — 光学设计",
+    "url": "https://www.bilibili.com/video/BV1gb1rzeE3d",
+    "source": "B站·光学设计",
+    "domain": "optical",
+    "category": "tech",
+    "summary": "-",
+    "published_at": "2026-12-02",
+    "fetched_at": "2026-12-02 17:49:21"
+  },
+  {
+    "id": "712f67c3a7dc",
+    "title": "[B站] <em class=\"keyword\">光学加工、<em class=\"keyword\">镀膜与集成的分步流程 — 逐光光学",
+    "url": "https://www.bilibili.com/video/BV1MFWt6nEnw",
+    "source": "B站·逐光光学",
+    "domain": "pvd",
+    "category": "tech",
+    "summary": "#光学加工 #光学镀膜 #光学装调 #光学",
+    "published_at": "2026-11-23",
+    "fetched_at": "2026-12-02 17:49:02"
+  },
+  {
+    "id": "adceebe06129",
+    "title": "[B站] 15.9也能贴3D<em class=\"keyword\">磁控溅射？IQOO16 3DAR膜测试 竟然超7硬度 — 猫猫团团官方账号",
+    "url": "https://www.bilibili.com/video/BV1Zjn86vEFC",
+    "source": "B站·猫猫团团官方账号",
+    "domain": "pvd",
+    "category": "tech",
+    "summary": "本次视频为10月23号晚上直播切片",
+    "published_at": "2026-10-23",
+    "fetched_at": "2026-12-02 17:49:00"
+  },
+  {
+    "id": "6ef7626a6f49",
+    "title": "[B站] 员工请假，老板竟然不批，<em class=\"keyword\">PVD镀膜厂家#<em class=\"keyword\">PVD镀膜厂#<em class=\"keyword\">PVD镀膜#智能穿戴<em class=\"keyword\">PVD真空镀膜厂#锌铝合金<em class=\"keyword\">镀膜 — 长辰一叶",
+    "url": "https://www.bilibili.com/video/BV1Qa1CzuEAt",
+    "source": "B站·长辰一叶",
+    "domain": "pvd",
+    "category": "tech",
+    "summary": "-",
+    "published_at": "2026-12-02",
+    "fetched_at": "2026-12-02 17:48:59"
+  },
+  {
+    "id": "fee8ee3faca0",
+    "title": "[B站] 汽车色彩材质 <em class=\"keyword\">CMF PS技法 绗缝画法和图案 — 小菜菜子ovo",
+    "url": "https://www.bilibili.com/video/BV1sF411K739",
+    "source": "B站·小菜菜子ovo",
+    "domain": "cmf",
+    "category": "tech",
+    "summary": "汽车色彩材质 CMF PS技法 绗缝画法和图案",
+    "published_at": "2022-07-17",
+    "fetched_at": "2026-12-02 17:48:36"
+  },
+  {
+    "id": "aab9c2648606",
+    "title": "科思创加强在法国的聚氨酯弹性体业务能力，总投资超2000万欧元",
+    "url": "https://www.aibang.com/a/72314",
+    "source": "aibang.com",
+    "domain": "cmf",
+    "category": "industry",
+    "summary": "2026年11月27日 -。科思创弹性体事业部在法国伊泽尔河畔罗芒（Romans-sur-Isère）的新生产设施正式投入运营，该项目总投资额超过2000万欧元。如今，科思创弹性体事业部将聚氨酯材料、Baulé®浇注设备、工艺技术专长以及应用支持相结合，帮助客户高效、可靠地开发并制造产品。科思创弹性体事业部负责人Thomas Braig表示：“我们的优势在于将化学、机械技术与工艺专长有机结合——从材料开发一直到高性能成品部件的生产。科思创集团创新与可持续发展负责人Torsten Heinemann表示：“创新不仅在于开发新材料，还在于重新思考这些材料的加工与使用方式。",
+    "published_at": "2026-12-02",
+    "fetched_at": "2026-12-02 17:48:25"
+  },
+  {
+    "id": "ec54128c82ee",
+    "title": "从车灯到动力电池！特种工程塑料正在汽车哪些部位发挥作用？",
+    "url": "https://www.aibang.com/a/72320",
+    "source": "aibang.com",
+    "domain": "cmf",
+    "category": "industry",
+    "summary": "一辆新能源汽车，究竟需要多少种高性能塑料。从800V高压电机的绝缘薄膜，到汽车大灯内部的精密反射器，再到高压母排、连接器和动力电池相关部件，越来越多的汽车功能零件正在采用高性能聚合物。这些塑料并不是普通的包装材料或内饰材料，而是需要在高温、高电压、长期摩擦或复杂化学环境下保持性能稳定的特种工程塑料。今天，我们结合国内外材料企业的公开案例，看看10种高性能塑料如何走进汽车产业链。汽车制造离不开塑料，但不同材料承担的功能存在很大差异。",
+    "published_at": "2026-12-02",
+    "fetched_at": "2026-12-02 17:48:25"
+  },
+  {
     "id": "73221bbd862c",
     "title": "[B站] COMSOL<em class=\"keyword\">光学系统中的结构-热-<em class=\"keyword\">光学性能仿真分析 — O88-888-888",
     "url": "https://www.bilibili.com/video/BV1nf4y1z7qo",

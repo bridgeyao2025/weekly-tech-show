@@ -1,5 +1,104 @@
 [
   {
+    "id": "b77c5e8b388a",
+    "title": "[B站] 数字微镜阵列（DMD）的<em class=\"keyword\">光学仿真与应用（1）||<em class=\"keyword\">光学三分钟24 — 之晓光学",
+    "url": "https://www.bilibili.com/video/BV18FhszEESd",
+    "source": "B站·之晓光学",
+    "domain": "optical",
+    "category": "tech",
+    "summary": "光学三分钟为一个固定栏目，每周三周六晚八点准时更新。\n本期介绍数字微镜阵列以及如何用Zemax对其进行仿真。\n希望大家多多关注收藏转发，感谢各位观看喵，首页有更多内容哦~",
+    "published_at": "2025-08-02",
+    "fetched_at": "2026-12-08 09:00:39"
+  },
+  {
+    "id": "ae1024260718",
+    "title": "[B站] <em class=\"keyword\">zemax光学设计：定焦、变焦，<em class=\"keyword\">光学镜头<em class=\"keyword\">设计，红外<em class=\"keyword\">光学系统<em class=\"keyword\">设计，可见光镜头，短波红外镜头， 制冷非 — zemax光学大佬",
+    "url": "https://www.bilibili.com/video/BV1ALkSzvExE",
+    "source": "B站·zemax光学大佬",
+    "domain": "optical",
+    "category": "tech",
+    "summary": "zemax光学设计：定焦、变焦，光学镜头设计，红外光学系统设计，可见光镜头，短波红外镜头， 制冷非制冷镜头！\n\n可见光镜头，远心镜头。zemax序列与非序列\n\n光学设计，光学仿真，接光学设计，光学设计任务，杂散光分析，光学设计。\n\nzemax codeV matlab lighttools tracepro\n\nZemax光学设计，光学结构设计。 光学设计 可出镜片加工图纸等。\n\n成像镜头，光束整形",
+    "published_at": "2026-12-07",
+    "fetched_at": "2026-12-08 09:00:37"
+  },
+  {
+    "id": "e336719dcc0d",
+    "title": "[B站] <em class=\"keyword\">光学镀膜从打样到小批量，要增加哪些验证？ — 华凝智科",
+    "url": "https://www.bilibili.com/video/BV11x1vz3EoV",
+    "source": "B站·华凝智科",
+    "domain": "pvd",
+    "category": "tech",
+    "summary": "第一，验证装载量变化对均匀性的影响——满载和空载的温场、气场完全不同；第二，验证批次间重复性——连续做三批，看光谱是否一致；第三，验证基片来料批次差异——不同批次的基片可能影响膜层附着。",
+    "published_at": "2026-12-03",
+    "fetched_at": "2026-12-08 09:00:18"
+  },
+  {
+    "id": "401cec3e0320",
+    "title": "[B站] 《材料类-<em class=\"keyword\">磁控溅射镀膜虚拟仿真实验》 — 北京润尼尔-机械中心",
+    "url": "https://www.bilibili.com/video/BV1HG411a7Cr",
+    "source": "B站·北京润尼尔-机械中心",
+    "domain": "pvd",
+    "category": "tech",
+    "summary": "磁控溅射镀膜技术是一种广泛应用于材料表面改性和薄膜制备的先进技术，因其均匀度高、色泽鲜艳等特点，成为首选涂层制备方法，被广泛应用于太阳能、电子、光学、生物医学、装饰等领域。通过模拟基片处理、安装、溅射镀膜、样片测试等技术环节，学生可掌握溅射镀膜的原理和操作流程，为后续的实践操作和学习打下牢固的基础！",
+    "published_at": "2023-12-15",
+    "fetched_at": "2026-12-08 09:00:16"
+  },
+  {
+    "id": "c1518f45a65a",
+    "title": "[B站] 手表配件厂商<em class=\"keyword\">PVD镀膜的关注点有哪些？ — 森丰真空镀膜加工厂家",
+    "url": "https://www.bilibili.com/video/BV1nw411x7G7",
+    "source": "B站·森丰真空镀膜加工厂家",
+    "domain": "pvd",
+    "category": "tech",
+    "summary": "-",
+    "published_at": "2023-11-09",
+    "fetched_at": "2026-12-08 09:00:15"
+  },
+  {
+    "id": "335bbc09cbfd",
+    "title": "[B站] 07 <em class=\"keyword\">PVD真空电镀工艺+NCVM工艺 第一节 - 试看 — 工程师学园",
+    "url": "https://www.bilibili.com/video/BV1pXHaeVEhL",
+    "source": "B站·工程师学园",
+    "domain": "pvd",
+    "category": "tech",
+    "summary": "",
+    "published_at": "2024-09-01",
+    "fetched_at": "2026-12-08 09:00:15"
+  },
+  {
+    "id": "daa9b66f6040",
+    "title": "[B站] 同样是<em class=\"keyword\">真空镀膜设备<em class=\"keyword\">PVD、CVD 、ALD  哪一种对<em class=\"keyword\">真空度的要求更高？ — 瑞派真空科技-凌生",
+    "url": "https://www.bilibili.com/video/BV1MbkrzXEhT",
+    "source": "B站·瑞派真空科技-凌生",
+    "domain": "pvd",
+    "category": "tech",
+    "summary": "##瑞派真空腔体 #真空腔体瑞派 #真空腔体厂家 #真空镀膜",
+    "published_at": "2026-12-03",
+    "fetched_at": "2026-12-08 09:00:15"
+  },
+  {
+    "id": "aba733eceb88",
+    "title": "中化国际发布机器人材料综合解决方案",
+    "url": "https://www.aibang.com/a/72482",
+    "source": "aibang.com",
+    "domain": "cmf",
+    "category": "industry",
+    "summary": "00500.SH）携手。股份有限公司（以下简称。化工新材料央企中化国际（。“材料赋能 智造未来”机器人材料解决方案。发布机器人材料综合解决方案、。",
+    "published_at": "2026-12-08",
+    "fetched_at": "2026-12-08 08:59:39"
+  },
+  {
+    "id": "f5ea3f4e9cd6",
+    "title": "低空飞行器热塑性复合材料应用与成型工艺解析：从结构选材到规模化制造",
+    "url": "https://www.aibang.com/a/72498",
+    "source": "aibang.com",
+    "domain": "cmf",
+    "category": "tech",
+    "summary": "一、先看装备谱系：为什么低空飞行器对复材这么敏感。低空经济的装备谱系相当宽：从多旋翼无人机、复合翼无人机、大型货运无人机，到载人 eVTOL、通航飞机、飞艇与各类特种低空平台。这使得复合材料成为低空飞行器结构的天然选择：碳纤维与玻纤复材以高比强度、高比刚度、可一体化成型的能力，替代金属结构，把重量从 “结构” 转移到 “电池与载荷” 上。但复材的价值不只在 “材料选得对”，更在 “工艺做得对”—— 同样一个机身，用热压罐还是模压、用预浸料还是 RTM、用热固还是热塑，决定的是成本、节拍、一致性与适航可行性。成型工艺的谱系，需要按 “材料形态 — 结构形态 — 批量 — 性能” 四个维度来理解。",
+    "published_at": "2026-12-08",
+    "fetched_at": "2026-12-08 08:59:39"
+  },
+  {
     "id": "c3ed1b185e63",
     "title": "[B站] 国产<em class=\"keyword\">光学设计软件，找初始结构还行 — 小询鱼",
     "url": "https://www.bilibili.com/video/BV1VZAKeuEce",

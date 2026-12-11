@@ -1,5 +1,71 @@
 [
   {
+    "id": "9af1953af80a",
+    "title": "[B站] 接<em class=\"keyword\">zemax光学设计、仿真、成像质量评估。<em class=\"keyword\">光学建模，<em class=\"keyword\">光学设计，<em class=\"keyword\">zemax建模<em class=\"keyword\">光学设计建模仿真，<em class=\"keyword\">光学设计，<em class=\"keyword\">zemax建模仿真分析，SYNOPSYS — zemax光学大佬",
+    "url": "https://www.bilibili.com/video/BV1BokozUESs",
+    "source": "B站·zemax光学大佬",
+    "domain": "optical",
+    "category": "tech",
+    "summary": "接zemax光学设计、仿真、成像质量评估。光学建模，光学设计，zemax建模\n光学设计建模仿真，光学设计，zemax建模仿真分析，SYNOPSYS， LightTools ，CODE V，ASAP等等。\nzemax光学设计，结构，仿真，优化\n，lighttools光学设计， 结构，仿真，优化。lighttools speos照明非成像光学设计教学zemax光学设计，结构，仿真，优化\n，lightt",
+    "published_at": "2026-12-08",
+    "fetched_at": "2026-12-11 13:01:00"
+  },
+  {
+    "id": "3899d0204799",
+    "title": "[B站] <em class=\"keyword\">ZEMAX光学镜头<em class=\"keyword\">设计视频 — 光与镜头",
+    "url": "https://www.bilibili.com/video/BV1RkCEzBEPA",
+    "source": "B站·光与镜头",
+    "domain": "optical",
+    "category": "tech",
+    "summary": "ZEMAX光学镜头设计视频",
+    "published_at": "2026-12-10",
+    "fetched_at": "2026-12-11 13:01:00"
+  },
+  {
+    "id": "58aa0b1b266f",
+    "title": "[B站] <em class=\"keyword\">光学镀膜不是“涂一层”那么简单！ — 华凝智科",
+    "url": "https://www.bilibili.com/video/BV1MekpzqEHw",
+    "source": "B站·华凝智科",
+    "domain": "pvd",
+    "category": "tech",
+    "summary": "实际上，光学镀膜是在真空环境中，通过物理或化学方法，在光学元件表面沉积一层或多层特定材料的薄膜。每一层的厚度都要精确控制在纳米级别，才能利用光的干涉原理改变反射、透射等光学特性。单层膜只能解决一个简单问题。多层膜每层厚度和折射率都影响最终光谱。层数越多，精度要求越高，工艺难度也越大。",
+    "published_at": "2026-12-09",
+    "fetched_at": "2026-12-11 13:00:43"
+  },
+  {
+    "id": "09ec762d21cf",
+    "title": "[B站] 第19集｜【<em class=\"keyword\">PVD】磁控溅射<em class=\"keyword\">镀膜原理：45秒看懂芯片里那层金属膜 — 芯机坊",
+    "url": "https://www.bilibili.com/video/BV1xeCBz1Eqa",
+    "source": "B站·芯机坊",
+    "domain": "pvd",
+    "category": "tech",
+    "summary": "本期是「PVD 工艺原理」系列。芯片里的金属膜怎么长出来？这条动画按真实工艺顺序拆成四步：\n\n1）抽真空——本底真空抽到位，腔体残余气体是膜层杂质的来源；\n2）辉光轰击——通入氩气、加直流电源，300–500eV 的 Ar⁺ 加速撞向金属靶材；\n3）磁控增强——靶背 N-S-N 磁铁形成正交电磁场，把电子束缚在靶面做弧线绕行，延长电子程、提高电离效率；\n4）沉积成膜——被击出的靶材原子飞向基片，逐",
+    "published_at": "2026-12-09",
+    "fetched_at": "2026-12-11 13:00:40"
+  },
+  {
+    "id": "123dc02633ad",
+    "title": "SLS 高分子 3D 打印：常用材料与适配工件解析",
+    "url": "https://www.aibang.com/a/72502",
+    "source": "aibang.com",
+    "domain": "cmf",
+    "category": "industry",
+    "summary": "在零部件开发中，塑料件的痛点大多卡在模具：一套注塑模具造价从数万到数十万不等，开发周期长达 4–8 周。如果零件年需求量仅数百件，或是产品结构尚未定型，开模的投入风险很高。面对这类需求，SLS 激光粉末烧结高分子 3D 打印是非常合适的方案，其中尼龙系列材料应用最为广泛。尼龙的强度、韧性、耐温、耐磨综合表现均衡，成型工艺成熟稳定，是高分子 3D 打印领域的主流材料。本文聚焦工件应用，梳理四类常用高分子材料各自适配的零件场景，以及选材时需要留意的边界条件。",
+    "published_at": "2026-12-11",
+    "fetched_at": "2026-12-11 13:00:07"
+  },
+  {
+    "id": "6d51c9abdf70",
+    "title": "泰和科技：光刻胶用酚醛树脂等材料目前未大批量供货",
+    "url": "https://36kr.com/newsflashes/4107301984011778?f=rss",
+    "source": "36氪",
+    "domain": "cmf",
+    "category": "industry",
+    "summary": "36氪获悉，泰和科技在互动平台表示，公司光刻胶用酚醛树脂等材料目前未大批量供货，产品收入尚未达到对经营状况产生较大影响的程度。",
+    "published_at": "2026-12-11",
+    "fetched_at": "2026-12-11 12:59:54"
+  },
+  {
     "id": "b77c5e8b388a",
     "title": "[B站] 数字微镜阵列（DMD）的<em class=\"keyword\">光学仿真与应用（1）||<em class=\"keyword\">光学三分钟24 — 之晓光学",
     "url": "https://www.bilibili.com/video/BV18FhszEESd",

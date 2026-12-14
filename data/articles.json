@@ -1,5 +1,93 @@
 [
   {
+    "id": "c6086fb708f1",
+    "title": "[B站] SPEOS入门-创建后尾灯导光条及<em class=\"keyword\">光学模拟 — 快乐捕鱼人",
+    "url": "https://www.bilibili.com/video/BV13T411E7ZX",
+    "source": "B站·快乐捕鱼人",
+    "domain": "optical",
+    "category": "tech",
+    "summary": "SPEOS入门-创建后尾灯导光条及光学模拟",
+    "published_at": "2022-07-20",
+    "fetched_at": "2026-12-14 10:58:49"
+  },
+  {
+    "id": "ccded16d6326",
+    "title": "[B站] <em class=\"keyword\">zemax-<em class=\"keyword\">光学设计-到时候学习了！<em class=\"keyword\">Zemax：西德莫尔目镜 — 理工院之光",
+    "url": "https://www.bilibili.com/video/BV1gyfUY5EMD",
+    "source": "B站·理工院之光",
+    "domain": "optical",
+    "category": "tech",
+    "summary": "用Zemax简单讲解并且复现西德莫尔望远镜，从原理到实操，新手也可以轻松上手！需要具体课件或者案例源文件可以在主页找联系方式。",
+    "published_at": "2025-01-27",
+    "fetched_at": "2026-12-14 10:58:48"
+  },
+  {
+    "id": "44993900b775",
+    "title": "[B站] 镜头是怎么算出来的｜<em class=\"keyword\">光学设计方法史 1839–2026 — Anvcor",
+    "url": "https://www.bilibili.com/video/BV1mZCEztEde",
+    "source": "B站·Anvcor",
+    "domain": "optical",
+    "category": "tech",
+    "summary": "今天，电脑追完几千条光线只要零点零四秒；在 1839 年之后的一百多年里，这件事要靠人拿对数表一条一条地算。这一期分五章讲镜头是怎么被算出来的：人工计算时代的薄透镜与对数表，机器替人追光线，阻尼最小二乘让机器自己改镜头，光学设计程序变成商品，以及今天的全局搜索与 AI。",
+    "published_at": "2026-12-12",
+    "fetched_at": "2026-12-14 10:58:48"
+  },
+  {
+    "id": "ab83d070d616",
+    "title": "[B站] 每周一镜_KL-001_95mm_F2.8可见光消热差物镜_<em class=\"keyword\">Zemax设计与优化 — 之晓光学",
+    "url": "https://www.bilibili.com/video/BV1UPC2zMEhW",
+    "source": "B站·之晓光学",
+    "domain": "optical",
+    "category": "tech",
+    "summary": "这期从论文里的八片球面初始结构出发，在 Zemax 里逐步调整焦距和 F 数，换用国产玻璃，设置评价函数，再做锤形优化和高低温多重结构。最后对照四套公开方案和一套参考结果，看看设计像质与公差表现为什么会给出不同的排序。\n本期题目、初始结构和公开方案\nhttps://www.knowptics.com/challenges/kl-001/\n下一期练习《白光精密双远心物镜》\nhttps://www.k",
+    "published_at": "2026-12-13",
+    "fetched_at": "2026-12-14 10:58:48"
+  },
+  {
+    "id": "614e45e25a85",
+    "title": "[B站] 为什么做芯片，要先轰炸一块铜？【<em class=\"keyword\">磁控溅射】 — 辞月赴尘",
+    "url": "https://www.bilibili.com/video/BV1gqkszVEiu",
+    "source": "B站·辞月赴尘",
+    "domain": "pvd",
+    "category": "tech",
+    "summary": "这块铜正在被轰炸：氩离子以每秒约五十公里的速度撞进表面，把铜原子一颗颗撞出来，铺到晶圆上。芯片里每一条铜导线开工之前，二十纳米宽的沟里都得先铺一层金属皮：要薄，不能断，还要一直铺到底。熔了倒进去不行，烧开蒸上去也不行。从格罗夫银板上的暗斑，到磁铁困住电子、让铜原子带电射进沟底，看这场原子级的轰炸。",
+    "published_at": "2026-12-07",
+    "fetched_at": "2026-12-14 10:58:26"
+  },
+  {
+    "id": "226c2537551d",
+    "title": "全球首发！赢创推出VESTAMID® E FUSE lite，面向超临界发泡的PEBA材料",
+    "url": "https://www.aibang.com/a/72511",
+    "source": "aibang.com",
+    "domain": "cmf",
+    "category": "industry",
+    "summary": "12月9日，在Interfoam展会现场。E FUSE lite。聚焦鞋材发泡应用，在轻量化、撕裂强度、回弹性能和加工适应性之间实现了良好平衡，为高性能发泡中底带来新的材料选择。材料尤其适用于超临界发泡鞋材，也可作为共混发泡材料的组分。因此，材料开发人员可以在实现鞋材轻量化的同时兼顾撕裂强度与回弹性能，为中底设计提供更大空间。",
+    "published_at": "2026-12-14",
+    "fetched_at": "2026-12-14 10:57:46"
+  },
+  {
+    "id": "6590bad28d43",
+    "title": "展会火热预定中！ 2027 NEPCON越南电子展启航，联动机器视觉、功能性材料、智慧工厂多主题同期展出",
+    "url": "https://www.x-techcon.com/article/217199.html",
+    "source": "x-techcon.com",
+    "domain": "cmf",
+    "category": "industry",
+    "summary": "2026-12-11 18:46:35。作为ITWA亚洲工业科技展览会越南站的核心旗舰展， NEPCON ASIA Vietnam 2027规模将翻倍、重磅起航。2027 NEPCON越南电子展启航，联动机器视觉、功能性材料、智慧工厂多主题同期展出。展会联动机器视觉、电子元器件、智慧工厂、薄膜胶带、功能性材料等多主题专题展同期举办,联动形成全产业链工业科技生态平台，在这里，您将直面工厂总经理、研发总监、技术负责人、采购经理等核心决策人群，通过高效精准的商贸对接，快速建立战略合作，深度开拓越南及东南亚千亿级电子制造市场。• 材料供应商(电子材料/功能材料)。",
+    "published_at": "2026-12-14",
+    "fetched_at": "2026-12-14 10:57:37"
+  },
+  {
+    "id": "7bebf8b0b8fd",
+    "title": "商务部：将德国辛德豪瑟材料有限公司移出出口管制管控名单",
+    "url": "https://36kr.com/newsflashes/4111429952734722?f=rss",
+    "source": "36氪",
+    "domain": "cmf",
+    "category": "industry",
+    "summary": "36氪获悉，商务部公告，根据《中华人民共和国出口管制法》第十八条和《中华人民共和国两用物项出口管制条例》第三十条等相关规定，对德国辛德豪瑟材料有限公司关于移出出口管制管控名单的申请，经审查评估，决定将其移出出口管制管控名单。本公告自公布之日起正式实施。",
+    "published_at": "2026-12-14",
+    "fetched_at": "2026-12-14 10:57:29"
+  },
+  {
     "id": "9af1953af80a",
     "title": "[B站] 接<em class=\"keyword\">zemax光学设计、仿真、成像质量评估。<em class=\"keyword\">光学建模，<em class=\"keyword\">光学设计，<em class=\"keyword\">zemax建模<em class=\"keyword\">光学设计建模仿真，<em class=\"keyword\">光学设计，<em class=\"keyword\">zemax建模仿真分析，SYNOPSYS — zemax光学大佬",
     "url": "https://www.bilibili.com/video/BV1BokozUESs",

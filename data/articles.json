@@ -1,5 +1,148 @@
 [
   {
+    "id": "59366d048274",
+    "title": "[B站] 【英文原版｜中英字幕】科罗拉多大学<em class=\"keyword\">光学工程①一阶<em class=\"keyword\">光学系统<em class=\"keyword\">设计｜OpticStudio·透镜组·近轴<em class=\"keyword\">光学｜First Order Optical 2017 — 名校课程-顶级中配",
+    "url": "https://www.bilibili.com/video/BV18iUTzrE5W",
+    "source": "B站·名校课程-顶级中配",
+    "domain": "optical",
+    "category": "tech",
+    "summary": "美国科罗拉多大学博尔德分校（CU Boulder）电气与光学工程王牌硕士课 ECEA 5600《光学工程①：一阶光学系统设计》（First Order Optical System Design）完整 46 讲中文配音版｜涵盖几何光学底层理论 + Zemax OpticStudio 工业级仿真软件实操！\n\n📌 本期看点\n· 从零吃透几何光学与成像本质：光线物理、针孔相机、斯涅尔定律、费马原理、薄透",
+    "published_at": "2026-12-15",
+    "fetched_at": "2026-12-17 04:38:24"
+  },
+  {
+    "id": "85f42554b87b",
+    "title": "[B站] <em class=\"keyword\">ZEMAX光学镜头<em class=\"keyword\">设计 — 光与镜头",
+    "url": "https://www.bilibili.com/video/BV1r3UuziEvH",
+    "source": "B站·光与镜头",
+    "domain": "optical",
+    "category": "tech",
+    "summary": "ZEMAX光学镜头设计",
+    "published_at": "2026-12-15",
+    "fetched_at": "2026-12-17 04:38:24"
+  },
+  {
+    "id": "07967f5dfa68",
+    "title": "[B站] 膜系设计——<em class=\"keyword\">光学镀膜的灵魂 — 华凝智科",
+    "url": "https://www.bilibili.com/video/BV1nTC7zCEWX",
+    "source": "B站·华凝智科",
+    "domain": "pvd",
+    "category": "tech",
+    "summary": "同样的设备、同样的材料，为什么有的镀出来光谱完美，有的怎么调都不对？\n区别往往在膜系设计上。膜系设计是光学镀膜的“配方”，决定了每一层镀什么材料、镀多厚、按什么顺序镀。膜系设计需要考虑目标光谱、基片折射率、膜材折射率、应力匹配和环境可靠性。好的膜系设计能用最少的层数实现目标性能，降低工艺难度和成本。设计不合理，再好的设备也镀不出合格的产品",
+    "published_at": "2026-12-16",
+    "fetched_at": "2026-12-17 04:38:06"
+  },
+  {
+    "id": "433d44e179b3",
+    "title": "[B站] 【<em class=\"keyword\">设计拆想】第1期 香薰机拆解-超声波雾化与塑胶材料的应用（<em class=\"keyword\">工业设计∙<em class=\"keyword\">CMF∙拆解） — 设计拆想",
+    "url": "https://www.bilibili.com/video/BV1nv41147X2",
+    "source": "B站·设计拆想",
+    "domain": "cmf",
+    "category": "tech",
+    "summary": "设计拆想第一个分享的视频，通过产品的拆解，来理解设计的想法；对产品的理解越深，对设计的把控力越强。",
+    "published_at": "2020-12-22",
+    "fetched_at": "2026-12-17 04:37:42"
+  },
+  {
+    "id": "35a36d25d26c",
+    "title": "[B站] 超级干货丨索尼智能手机<em class=\"keyword\">工业设计和<em class=\"keyword\">CMF设计详解 — CMF设计军团",
+    "url": "https://www.bilibili.com/video/BV1zF4m1K7fE",
+    "source": "B站·CMF设计军团",
+    "domain": "cmf",
+    "category": "tech",
+    "summary": "索尼手机各个部件如何进行组合，以及从设计的角度如何去提升产品细节来打动用户\n在CMF的角度上，索尼的CMF策略则是“把握当下”，非常注重从日常生活中的瞬间捕捉灵感，从现有的角度去深化颜色。",
+    "published_at": "2024-04-09",
+    "fetched_at": "2026-12-17 04:37:42"
+  },
+  {
+    "id": "a852dfe79f02",
+    "title": "[B站] 产品<em class=\"keyword\">设计师，一定要会做<em class=\"keyword\">CMF设计！ — 犀牛KS渲染教程",
+    "url": "https://www.bilibili.com/video/BV13jM366Eko",
+    "source": "B站·犀牛KS渲染教程",
+    "domain": "cmf",
+    "category": "tech",
+    "summary": "添加客服老师：zem7259，备注来源【KS-B站】，即可领取产品CMF资料大全！",
+    "published_at": "2026-07-08",
+    "fetched_at": "2026-12-17 04:37:42"
+  },
+  {
+    "id": "4ea8e4de2048",
+    "title": "[B站] 车卖得好不好，颜色也说了算：<em class=\"keyword\">CMF 数据管理为什么是老大难 — ShareCreators",
+    "url": "https://www.bilibili.com/video/BV1dPCXzaEwT",
+    "source": "B站·ShareCreators",
+    "domain": "cmf",
+    "category": "tech",
+    "summary": "一辆车卖得好不好，配置和外观哪个更重要？车色、内饰配色、材料质感，越来越直接地影响消费者选哪辆车。CMF 选得准不准，直接连着市场。\n但 CMF 数据管理一直是个老大难问题。它要经过设计、采购、生产、销售好几个环节，每个环节都有自己的说法。同一个蓝色，设计部门叫湖蓝，销售叫水蓝，到了售后又是另一个名字。\n这期视频讲 ShareCreators 给一家新势力车企做的整套 CMF 管理方案：\n把 CM",
+    "published_at": "2026-12-16",
+    "fetched_at": "2026-12-17 04:37:41"
+  },
+  {
+    "id": "2cd84256864d",
+    "title": "[B站] <em class=\"keyword\">材料表面新技术-<em class=\"keyword\">材料表面工程-现代表面技术-高能束流表面加工过程 — OasisKernel",
+    "url": "https://www.bilibili.com/video/BV1Qz411q7Zs",
+    "source": "B站·OasisKernel",
+    "domain": "cmf",
+    "category": "tech",
+    "summary": "东北大学",
+    "published_at": "2020-05-20",
+    "fetched_at": "2026-12-17 04:37:41"
+  },
+  {
+    "id": "46737cc0b017",
+    "title": "道恩股份子公司拟 6.22 亿元新建基地，新增 17 万吨改性工程塑料产能",
+    "url": "https://www.aibang.com/a/72555",
+    "source": "aibang.com",
+    "domain": "cmf",
+    "category": "industry",
+    "summary": "12 月 15 日，道恩股份发布公告，其控股子公司。计划斥资 6.22 亿元，于青岛胶州上合示范区打造高性能聚合物研发中试及绿色智能产业化上合总部项目。青岛海尔新材料研发有限公司。产品方向覆盖长玻纤、长碳纤增强热塑性材料，低 VOC 改性料，兼具高韧性、抗蠕变、耐温变与优良外观的改性材料，导电导热、电磁屏蔽、透波类功能高分子复合材料，以及 PEEK、PEI、SPS、PPA 等碳纤维增强特种工程塑料。同步，企业在山东龙口基地布局 TPU、多元醇、共聚酯等上游配套材料扩产，和改性塑料业务形成产业链联动。",
+    "published_at": "2026-12-17",
+    "fetched_at": "2026-12-17 04:37:31"
+  },
+  {
+    "id": "70baa3f0b1b8",
+    "title": "中化国际和优步联手推进仿人机器人复合材料",
+    "url": "https://www.aibang.com/a/72563",
+    "source": "aibang.com",
+    "domain": "cmf",
+    "category": "industry",
+    "summary": "它与深圳优步科技的合作将把这项研究带入实际的工业应用。优步科技总部坐落于深圳，专注人形机器人与智能服务机器人研发，2023 年于港交所上市。随着中国加大推进仿人机器人的力度，中化集团正在动员其新成立的复合材料研究所，加快该行业高性能材料的开发。中化国际与深圳优步科技达成合作，联合开发并验证机器人领域先进材料，融合大型国有化工企业的产业积淀与民营机器人企业的技术优势。中化国际是国内化学与先进材料领域的重要主体，上交所上市，由国资委监管的中央企业中化控股有限责任公司实际控股。",
+    "published_at": "2026-12-17",
+    "fetched_at": "2026-12-17 04:37:31"
+  },
+  {
+    "id": "5570e1357102",
+    "title": "首个千吨级丙烯基弹性体（PBE）项目投产",
+    "url": "https://www.aibang.com/a/72570",
+    "source": "aibang.com",
+    "domain": "cmf",
+    "category": "industry",
+    "summary": "采用中国石化自主研发技术的。首个千吨级丙烯基弹性体（。对推动我国高端聚烯烃材料国产化提升产业链供应链自主可控水平具有重要意义。是一种以丙烯为主要原料制备的高性能合成材料，兼具塑料的加工性能和橡胶的柔韧性、弹性，广泛应用于高性能包装、建筑材料、医疗卫生等领域。自主技术规模化工业应用提供支撑，进一步拓展高端合成材料产业发展空间。",
+    "published_at": "2026-12-17",
+    "fetched_at": "2026-12-17 04:37:31"
+  },
+  {
+    "id": "7475a193b0ca",
+    "title": "塑料也会被水“泡坏”？盘点5种耐水解高性能材料",
+    "url": "https://www.aibang.com/a/72576",
+    "source": "aibang.com",
+    "domain": "cmf",
+    "category": "industry",
+    "summary": "生活中，无论是塑料水杯、塑料管道，还是各种容器，我们似乎早已习惯了塑料与水打交道。但有意思的是，有些塑料虽然短时间接触水没有问题，一旦长期处于高温高湿环境，机械性能却可能逐渐下降，甚至出现开裂、脆化等问题。今天，我们就来聊聊塑料的耐水解性能，以及5种具有代表性的高性能材料。，主要是水分进入材料内部；。吸水就像水分进入链条之间的空隙，可能改变材料的尺寸及部分物理性能。",
+    "published_at": "2026-12-17",
+    "fetched_at": "2026-12-17 04:37:31"
+  },
+  {
+    "id": "1d3313abc5d7",
+    "title": "一颗“锌”的野心：天佑晶创如何用6项专利，重新定义“抗菌除臭”这件事",
+    "url": "https://www.dianqizazhi.com/2026/12/15/75767.html",
+    "source": "电器杂志",
+    "domain": "cmf",
+    "category": "patent",
+    "summary": "异味，大概是日常生活中最不被认真对待的“痛点”。鞋柜一打开，那股闷了一夜的酸腐气；洗衣机胶圈边缘泛起的黑霉味； [&#8230;]",
+    "published_at": "2026-12-15",
+    "fetched_at": "2026-12-17 04:37:19"
+  },
+  {
     "id": "c6086fb708f1",
     "title": "[B站] SPEOS入门-创建后尾灯导光条及<em class=\"keyword\">光学模拟 — 快乐捕鱼人",
     "url": "https://www.bilibili.com/video/BV13T411E7ZX",

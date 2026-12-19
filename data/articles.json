@@ -1,5 +1,82 @@
 [
   {
+    "id": "470b7f3d3f4e",
+    "title": "[B站] SPEOS入门-显示屏背光模组材料选型及<em class=\"keyword\">光学模拟 — 快乐捕鱼人",
+    "url": "https://www.bilibili.com/video/BV1aT411E7qk",
+    "source": "B站·快乐捕鱼人",
+    "domain": "optical",
+    "category": "tech",
+    "summary": "SPEOS入门-显示屏背光模组材料选型及光学模拟",
+    "published_at": "2022-07-24",
+    "fetched_at": "2026-12-20 00:18:34"
+  },
+  {
+    "id": "8cd08e64149c",
+    "title": "[B站] <em class=\"keyword\">ZEMAX光学镜头<em class=\"keyword\">设计技巧—近轴面 — 光与镜头",
+    "url": "https://www.bilibili.com/video/BV1nAU5z7EfD",
+    "source": "B站·光与镜头",
+    "domain": "optical",
+    "category": "tech",
+    "summary": "ZEMAX光学镜头设计技巧—近轴面",
+    "published_at": "2026-12-19",
+    "fetched_at": "2026-12-20 00:18:32"
+  },
+  {
+    "id": "4bb3abaa085d",
+    "title": "[B站] <em class=\"keyword\">PVD镀膜厂家#<em class=\"keyword\">PVD镀膜厂#<em class=\"keyword\">PVD镀膜#智能穿戴<em class=\"keyword\">PVD真空镀膜厂#锌铝合金<em class=\"keyword\">镀膜 — 长辰一叶",
+    "url": "https://www.bilibili.com/video/BV1YQmozDEMD",
+    "source": "B站·长辰一叶",
+    "domain": "pvd",
+    "category": "tech",
+    "summary": "-",
+    "published_at": "2026-12-17",
+    "fetched_at": "2026-12-20 00:18:07"
+  },
+  {
+    "id": "846452805a97",
+    "title": "从废旧塑料出发：LG化学的循环经济发展新路径",
+    "url": "https://www.aibang.com/a/72590",
+    "source": "aibang.com",
+    "domain": "cmf",
+    "category": "industry",
+    "summary": "Circular loop。LG化学始终将循环经济作为推动企业可持续发展的核心战略之一，贯穿产品从原料获取、生产、使用到回收的全生命周期，积极减少资源消耗并扩大循环利用，以降低对环境的影响。回收循环是将消费者使用后丢弃的废旧塑料进行回收再利用，通过机械、化学回收两种方式制成新的塑料材料。机械回收是将最终消费者使用后废弃的电视、冰箱、洗衣机等产品进行回收，经过分离、粉碎后，以机械回收技术制备成新的PCR材料，该方式适用于单一材质或污染较小的废弃物，在节约成本和能耗方面效率较高。2025年，PC系列产品中再生材料的投入比例达8.2%，同比增长2.9%，其他产品中的再生材料占比也均实现稳步增长。",
+    "published_at": "2026-12-20",
+    "fetched_at": "2026-12-20 00:17:32"
+  },
+  {
+    "id": "d252fbc4b6c9",
+    "title": "一块制动踏板支架，讲清工程塑料的选材逻辑",
+    "url": "https://www.aibang.com/a/72637",
+    "source": "aibang.com",
+    "domain": "cmf",
+    "category": "industry",
+    "summary": "这也让我们重新关注一个问题：。工程塑料的性能边界究竟在哪里。近日，汽车制动踏板支架材质引发关注，从工程塑料到金属材料，零部件材料选择背后，值得思考的不只是材料本身，更是强度、刚度、耐热性与轻量化之间如何取得平衡。树脂基体的耐热能力、纤维的长度与排列方向，以及最终零件的结构设计和成型工艺，都会影响材料的实际表现。以常见的玻纤增强材料为例。",
+    "published_at": "2026-12-20",
+    "fetched_at": "2026-12-20 00:17:32"
+  },
+  {
+    "id": "0a11af078bfa",
+    "title": "Manus 2.0登顶，GPT-6.3 Astra表现跃升，Einsia AI揭示Agent视频剪辑与创作瓶颈",
+    "url": "https://www.x-techcon.com/article/219428.html",
+    "source": "x-techcon.com",
+    "domain": "cmf",
+    "category": "industry",
+    "summary": "Manus 2.0登顶，GPT-6.3 Astra表现跃升，Einsia AI揭示Agent视频剪辑与创作瓶颈。2026-12-19 14:30:00。",
+    "published_at": "2026-12-20",
+    "fetched_at": "2026-12-20 00:17:24"
+  },
+  {
+    "id": "ed50df71ae10",
+    "title": "海尔新材料投资6.22亿元建设高性能聚合物基地",
+    "url": "https://www.dianqizazhi.com/2026/12/18/75835.html",
+    "source": "电器杂志",
+    "domain": "cmf",
+    "category": "tech",
+    "summary": "近日，道恩股份发布公告称，公司董事会审议通过控股子公司青岛海尔新材料研发有限公司（以下简称海尔新材）投资6.2 [&#8230;]",
+    "published_at": "2026-12-18",
+    "fetched_at": "2026-12-20 00:17:21"
+  },
+  {
     "id": "59366d048274",
     "title": "[B站] 【英文原版｜中英字幕】科罗拉多大学<em class=\"keyword\">光学工程①一阶<em class=\"keyword\">光学系统<em class=\"keyword\">设计｜OpticStudio·透镜组·近轴<em class=\"keyword\">光学｜First Order Optical 2017 — 名校课程-顶级中配",
     "url": "https://www.bilibili.com/video/BV18iUTzrE5W",

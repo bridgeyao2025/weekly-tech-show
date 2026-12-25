@@ -1,5 +1,71 @@
 [
   {
+    "id": "d5654dba479f",
+    "title": "[B站] <em class=\"keyword\">Zemax光学设计教学培训带人 — 光学设计",
+    "url": "https://www.bilibili.com/video/BV1eRSTzpEMv",
+    "source": "B站·光学设计",
+    "domain": "optical",
+    "category": "tech",
+    "summary": "-",
+    "published_at": "2026-12-25",
+    "fetched_at": "2026-12-26 02:07:18"
+  },
+  {
+    "id": "25faf6bba19d",
+    "title": "[B站] （满分<em class=\"keyword\">设计）第十五届全国大学生光电<em class=\"keyword\">设计竞赛“宇瞳杯”<em class=\"keyword\">光学设计赛题1大光圈车载镜头<em class=\"keyword\">设计 — 毕业设计区作品演示",
+    "url": "https://www.bilibili.com/video/BV1G1SczNERL",
+    "source": "B站·毕业设计区作品演示",
+    "domain": "optical",
+    "category": "tech",
+    "summary": "（满分设计）第十五届全国大学生光电设计竞赛“宇瞳杯”光学设计赛题1大光圈车载镜头设计",
+    "published_at": "2026-12-21",
+    "fetched_at": "2026-12-26 02:07:18"
+  },
+  {
+    "id": "c01d7c4f9d3d",
+    "title": "[B站] 重要的事情说三遍，<em class=\"keyword\">镀膜，<em class=\"keyword\">镀膜，<em class=\"keyword\">镀膜 — 三星手机维修小铺",
+    "url": "https://www.bilibili.com/video/BV1m3USzZE1F",
+    "source": "B站·三星手机维修小铺",
+    "domain": "pvd",
+    "category": "tech",
+    "summary": "-",
+    "published_at": "2026-12-23",
+    "fetched_at": "2026-12-26 02:06:58"
+  },
+  {
+    "id": "6b5749c03092",
+    "title": "别让好材料卡在工艺上！中研股份CF/PEEK预浸料，深度适配您的AFP/ATL产线",
+    "url": "https://www.aibang.com/a/72709",
+    "source": "aibang.com",
+    "domain": "cmf",
+    "category": "tech",
+    "summary": "今天，我们不谈空洞的宏观概念，而是想和各位研发工程师、工艺工程师、采购专家聊聊：。在高端制造的严苛工况下，中研股份的CF/PEEK预浸料，究竟能为您解决什么实际问题。在航空航天、新能源汽车、高端装备等领域，结构材料的迭代正悄然发生。当传统材料难以满足极致的减重需求，当热固性复合材料受制于存储与回收的痛点，聚醚醚酮（PEEK）与碳纤维的结合，正成为破局的关键。我们深知，只有您的加工顺畅，材料才能发挥极致性能。",
+    "published_at": "2026-12-26",
+    "fetched_at": "2026-12-26 02:06:21"
+  },
+  {
+    "id": "1e592a1765ba",
+    "title": "金属粉末循环再造：再生材料拓宽3D打印低碳版图",
+    "url": "https://www.aibang.com/a/72770",
+    "source": "aibang.com",
+    "domain": "cmf",
+    "category": "industry",
+    "summary": "优势，被视作可持续制造的重要方向，但它并非天然等于低碳制造。高品质原生金属粉末制备能耗高、碳排放突出，打印环节也会产生失效粉末与加工残料。，实现既能减少原生资源消耗、控制成本，也为钛合金等高价值材料搭建起。国内产业链在再生钛粉、循环铁基粉末方向推进更快，再生材料已经脱离简单废料回收的初级阶段，走向。上为高价值钛合金材料循环利用提供了产业化方案。",
+    "published_at": "2026-12-26",
+    "fetched_at": "2026-12-26 02:06:21"
+  },
+  {
+    "id": "16447c6484ca",
+    "title": "5分钟看懂复合材料：为什么它不是“塑料+纤维”那么简单",
+    "url": "https://www.aibang.com/a/72794",
+    "source": "aibang.com",
+    "domain": "cmf",
+    "category": "industry",
+    "summary": "它的性能由增强体、基体、界面、铺层、工艺和缺陷共同决定。，局限也来自这种复杂性。5分钟看懂复合材料：为什么它不是“塑料+纤维”那么简单。把复材看成一套“材料、结构、工艺、检测”共同作用的系统。复合材料构件层合板示意图。",
+    "published_at": "2026-12-26",
+    "fetched_at": "2026-12-26 02:06:21"
+  },
+  {
     "id": "7493e9cb1ad4",
     "title": "[B站] （满分设计）第十五届全国大学生光电设计竞赛“宇瞳杯”<em class=\"keyword\">光学设计赛题2舱内DLP投影物镜设计 — 毕业设计区作品演示",
     "url": "https://www.bilibili.com/video/BV1ptSAzsEry",

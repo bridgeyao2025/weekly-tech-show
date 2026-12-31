@@ -1,5 +1,26 @@
 [
   {
+    "date": "2027-01-01 03:17:06",
+    "domain": "optical",
+    "fetched": 15,
+    "new": 1,
+    "total": 5730
+  },
+  {
+    "date": "2027-01-01 03:16:44",
+    "domain": "pvd",
+    "fetched": 59,
+    "new": 0,
+    "total": 5729
+  },
+  {
+    "date": "2027-01-01 03:16:21",
+    "domain": "cmf",
+    "fetched": 21,
+    "new": 4,
+    "total": 5729
+  },
+  {
     "date": "2026-12-29 05:51:22",
     "domain": "optical",
     "fetched": 13,
@@ -565,26 +586,5 @@
     "fetched": 69,
     "new": 52,
     "total": 4506
-  },
-  {
-    "date": "2026-10-11 00:39:36",
-    "domain": "optical",
-    "fetched": 28,
-    "new": 12,
-    "total": 4454
-  },
-  {
-    "date": "2026-10-11 00:39:10",
-    "domain": "pvd",
-    "fetched": 72,
-    "new": 13,
-    "total": 4442
-  },
-  {
-    "date": "2026-10-11 00:38:44",
-    "domain": "cmf",
-    "fetched": 68,
-    "new": 51,
-    "total": 4429
   }
 ]

@@ -1,5 +1,27 @@
 [
   {
+    "id": "bde4ac05df09",
+    "title": "[B站] 【中配+英原】科罗拉多大学CU Boulder-<em class=\"keyword\">光学工程②：<em class=\"keyword\">光学效率与分辨率（全50讲）｜<em class=\"keyword\">Zemax·波动<em class=\"keyword\">光学｜Optical Engineering 2017 — 名校课程-顶级中配",
+    "url": "https://www.bilibili.com/video/BV19x2SzhEoN",
+    "source": "B站·名校课程-顶级中配",
+    "domain": "optical",
+    "category": "tech",
+    "summary": "科罗拉多大学（CU Boulder）电气硕士课ECEA 5601，McLeod/Sullivan教授亲授，承接光学工程①，全50讲（5.6h）打通高斯光束、衍射分辨与辐射度学，含Zemax实操与实验。\n\n· 高斯光束（1–12）：q参数、ABCD追迹、激光演示与光纤耦合\n· 波动光学（13–20）：麦克斯韦方程、空间频率、菲涅尔与布鲁斯特角\n· 傅里叶光学（21–30）：透镜变换、艾里斑、CTF/",
+    "published_at": "2027-01-01",
+    "fetched_at": "2027-01-02 03:16:10"
+  },
+  {
+    "id": "322430dbf9aa",
+    "title": "[B站] 【阳江探厂】高精尖<em class=\"keyword\">PVD工艺之DLC涂层#EDC#古肉#DLC涂层#纳米材料#<em class=\"keyword\">PVD — GURU古肉EDC",
+    "url": "https://www.bilibili.com/video/BV1A42tzHEmK",
+    "source": "B站·GURU古肉EDC",
+    "domain": "pvd",
+    "category": "tech",
+    "summary": "-",
+    "published_at": "2026-12-31",
+    "fetched_at": "2027-01-02 03:15:48"
+  },
+  {
     "id": "4ac3ebb548d3",
     "title": "[B站] 工程化镜头<em class=\"keyword\">设计挑战——每日一镜项目介绍||<em class=\"keyword\">光学三分钟152 — 之晓光学",
     "url": "https://www.bilibili.com/video/BV1Qj2CzVEfY",
